@@ -1,0 +1,7 @@
+Welcome to the go-ftw wiki!
+
+# FAQ
+
+- My tests won't run!
+
+If you are using the modsecurity coreruleset tests, then you need to apply a patch for more stricted data types. You can find it here.
